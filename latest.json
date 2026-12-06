@@ -52,8 +52,8 @@
       "published": "2026-12-06T19:55:22Z"
     },
     "plugin-docker": {
-      "version": "0.1.1",
-      "tag": "plugin-docker-v0.1.1",
+      "version": "0.1.2",
+      "tag": "plugin-docker-v0.1.2",
       "source": "AllyHub-app/plugin-docker",
       "assets": [
         "SHA256SUMS",
@@ -65,7 +65,7 @@
         "plugin-docker-linux-arm64",
         "plugin-docker-linux-arm64.tar.gz"
       ],
-      "published": "2026-11-19T17:04:52Z"
+      "published": "2026-12-06T20:28:07Z"
     },
     "plugin-forms": {
       "version": "0.3.3",
