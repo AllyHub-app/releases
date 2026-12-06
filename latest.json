@@ -2,8 +2,8 @@
   "schema": 1,
   "components": {
     "app": {
-      "version": "0.1.136",
-      "tag": "app-v0.1.136",
+      "version": "0.1.137",
+      "tag": "app-v0.1.137",
       "source": "AllyHub-app/app",
       "assets": [
         "AllyHub-macos.zip",
@@ -17,7 +17,7 @@
         "allyhub-linux-arm64.tar.gz",
         "install-linux.sh"
       ],
-      "published": "2026-12-02T14:54:16Z"
+      "published": "2026-12-06T13:49:34Z"
     },
     "plugin-computer": {
       "version": "0.2.20",
