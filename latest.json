@@ -20,8 +20,8 @@
       "published": "2026-12-06T20:22:10Z"
     },
     "plugin-computer": {
-      "version": "0.2.24",
-      "tag": "plugin-computer-v0.2.24",
+      "version": "0.2.25",
+      "tag": "plugin-computer-v0.2.25",
       "source": "AllyHub-app/plugin-computer",
       "assets": [
         "SHA256SUMS",
@@ -33,7 +33,7 @@
         "plugin-computer-linux-arm64",
         "plugin-computer-linux-arm64.tar.gz"
       ],
-      "published": "2026-12-06T19:14:19Z"
+      "published": "2026-12-06T20:39:22Z"
     },
     "plugin-dashboards": {
       "version": "0.1.2",
