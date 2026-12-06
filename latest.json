@@ -68,8 +68,8 @@
       "published": "2026-11-19T17:04:52Z"
     },
     "plugin-forms": {
-      "version": "0.3.2",
-      "tag": "plugin-forms-v0.3.2",
+      "version": "0.3.3",
+      "tag": "plugin-forms-v0.3.3",
       "source": "AllyHub-app/plugin-forms",
       "assets": [
         "SHA256SUMS",
@@ -81,7 +81,7 @@
         "plugin-forms-linux-arm64",
         "plugin-forms-linux-arm64.tar.gz"
       ],
-      "published": "2026-11-19T15:05:19Z"
+      "published": "2026-12-06T19:54:03Z"
     },
     "plugin-keephome": {
       "version": "0.2.3",
