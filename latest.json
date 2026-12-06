@@ -36,8 +36,8 @@
       "published": "2026-12-06T19:14:19Z"
     },
     "plugin-dashboards": {
-      "version": "0.1.1",
-      "tag": "plugin-dashboards-v0.1.1",
+      "version": "0.1.2",
+      "tag": "plugin-dashboards-v0.1.2",
       "source": "AllyHub-app/plugin-dashboards",
       "assets": [
         "SHA256SUMS",
@@ -49,7 +49,7 @@
         "plugin-dashboards-linux-arm64",
         "plugin-dashboards-linux-arm64.tar.gz"
       ],
-      "published": "2026-11-25T13:37:30Z"
+      "published": "2026-12-06T19:55:22Z"
     },
     "plugin-docker": {
       "version": "0.1.1",
