@@ -56,6 +56,22 @@
       "icon": "shippingbox",
       "repo": "AllyHub-app/plugin-docker",
       "public": true
+    },
+    {
+      "id": "allyhub.mattermost",
+      "name": "Mattermost",
+      "description": "Mattermost dla Ally: kanały, nieprzeczytane, wątki i odpowiedzi za Twoją zgodą (osobisty token, kilka serwerów)",
+      "icon": "bubble.left.and.bubble.right",
+      "repo": "AllyHub-app/plugin-mattermost",
+      "public": true
+    },
+    {
+      "id": "allyhub.discord",
+      "name": "Discord",
+      "description": "Discord (bot) dla Ally: kanały, nowe wiadomości, wątki i odpowiedzi za Twoją zgodą",
+      "icon": "bubble.left.and.text.bubble.right",
+      "repo": "AllyHub-app/plugin-discord",
+      "public": true
     }
   ]
 }
